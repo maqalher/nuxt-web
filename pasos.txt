@@ -1,0 +1,32 @@
+npm install -D ts-node
+    para ejecutar typescrip
+
+
+npx nuxi add api home-reviews
+
+guardar la migracion de Productos
+    npx prisma migrate dev --name product-model
+
+    npm run seed para crear los productos
+
+endpoint
+    npx nuxi add api products
+
+guardar la migracion de Usuarios
+    npx prisma migrate dev --name user-model
+    npm run seed para crear los usuarios
+
+npm install bcryptjs
+
+nuxt auth
+    npx nuxi@latest module add auth-utils
+
+cloudinary
+npm i cloudinary
+
+uuid
+npm i uuid
+
+guardar la migracion de ProductReview
+    npx prisma migrate dev --name user-review-model
+    npm run seed para crear los de las resnias
