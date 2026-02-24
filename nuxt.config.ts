@@ -37,7 +37,7 @@ export default defineNuxtConfig({
   nitro: {
     prerender: {
       routes: ['/', '/about', '/contact', '/pricing', '/products'], // rutas pregeneradas
-      ignore: ['/dashboard', '/dashboard/**'], // rutas ignoradas
+      ignore: ['/dashboard', '/dashboard/**', '/error-old'], // rutas ignoradas
       // Habilitar el crawlLinks para descubrit enlaces automaticamante
       crawlLinks: true,
     }
